@@ -33,7 +33,7 @@
 ## 可视化看板展示
 
 **1. 月度 GMV 与订单量趋势图：**
-![4]([output/dashboard/月度GMV与订单量趋势.png](https://github.com/ningg7/Olist-Ecommerce-Data-Analysis-System/blob/main/4.png?raw=true))
+![4.png]([output/dashboard/月度GMV与订单量趋势.png](https://github.com/ningg7/Olist-Ecommerce-Data-Analysis-System/blob/main/4.png?raw=true))
 
 **2. 品类经营矩阵（延迟率 vs 差评率）：**
 ![品类延迟与低星差评散点图](output/dashboard/品类延迟与低星差评散点图.png)
