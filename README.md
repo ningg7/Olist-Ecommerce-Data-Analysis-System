@@ -47,10 +47,12 @@
 ```text
 Olist_Analysis/
 │
-├── Olist_ecommerce_analysis.ipynb   # 核心分析代码 (含数据清洗、SQL查询、Python分析全流程)
-├── README.md                        # 项目说明文档
+├── Olist_ecommerce_analysis.ipynb  # 核心分析代码（含数据清洗、SQL查询、Python可视化）
+├── README.md                       # 项目说明文档（核心结论与看板展示）
 │
-└── output/                          # 数据结果与可视化产出
-    ├── dashboard/                   # Tableau/Python 可视化图表集 (PNG)
-    ├── clean/                       # 清洗后的结果数据 (CSV)
-    └── 核心指标计算表.xlsx            # 汇总的指标结果# olist_analysis
+├── 数据可视化图/                    # 所有数据分析图表产出
+│   ├── 整体经营指标/                # 核心大盘、GMV、履约、支付方式等看板
+│   ├── 商品品类分析/                # 各品类GMV、差评率、延迟率等图表
+│   └── 地区维度分析/                # 巴西各州GMV分布地图
+│
+└── 核心指标计算表.xlsx              # 数据清洗后的结果数据与指标汇总
