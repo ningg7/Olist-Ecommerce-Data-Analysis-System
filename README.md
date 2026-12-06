@@ -18,6 +18,9 @@ Olist_Analysis/
 │
 └── 核心指标计算表.xlsx              # 数据清洗后的结果数据与指标汇总
 
+---
+
+
 ## 技术栈与核心能力
 *   **数据提取与处理**：SQL (SQLite) 高级查询（多表 JOIN、CTE 预处理、窗口函数 LAG）、Python (Pandas)。
 *   **数据可视化**：Tableau（交互式看板搭建）、Python (Matplotlib、WordCloud)。
